@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mohammedemad.pages.dev/sitemap.xml
